@@ -1,0 +1,10 @@
+{
+  "name": "invoice-tools",
+  "version": "1.0.0",
+  "description": "Small invoice helpers used to practise GitHub Actions",
+  "main": "src/invoice.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
